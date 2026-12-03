@@ -15,10 +15,10 @@
         "openspout/openspout": "^5.15.4"
     },
     "require-dev": {
-        "infection/infection": "^0.35.12",
+        "infection/infection": "^0.35.15",
         "phpoffice/phpspreadsheet": "^5.12.0",
         "phpstan/phpstan": "^2.3.7",
-        "phpstan/phpstan-phpunit": "^2.1.4",
+        "phpstan/phpstan-phpunit": "^2.1.7",
         "phpunit/phpunit": "^13.4.8",
         "slam/php-cs-fixer-extensions": "^3.16.0"
     },

@@ -15,7 +15,7 @@
         "openspout/openspout": "^5.16.0"
     },
     "require-dev": {
-        "infection/infection": "^0.35.15",
+        "infection/infection": "^0.35.16",
         "phpoffice/phpspreadsheet": "^5.12.0",
         "phpstan/phpstan": "^2.4.0",
         "phpstan/phpstan-phpunit": "^2.1.11",
